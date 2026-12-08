@@ -22,7 +22,7 @@ Everyone's welcome: [email me](mailto:czech@math.univ-paris13.fr) to be added to
 | 18 Nov 2026<br>14:00–15:30 | 2   | Introductory stuff continued                  | Thomas Moore   | [BU Grands Moulins](https://maps.app.goo.gl/S5EkFSFoc9UYjdoZ6), room 8 | [pdf](/files/operads/operads-notes-2.pdf) |
 | 25 Nov 2026<br>14:00–15:30 | 3   | Monads                                        | Elsa Lubek     | ~~[BU Grands Moulins](https://maps.app.goo.gl/S5EkFSFoc9UYjdoZ6), room 7~~ online (blocus of BU) | [pdf](/files/operads/operads-notes-3.pdf) |
 | 2 Dec 2026<br><span class="moved">16:00–17:30</span> | 4 | Homotopy & homology of algebras over an operad | Dominik Gdesz | Sophie Germain building, room 3071 | –     |
-| 9 Dec 2026<br><span class="moved">15:00–16:00</span> | 5 | The Recognition Principle | Tomás Fernández | Jussieu, Informatics room (5th floor) | –     |
+| 9 Dec 2026<br>14:00–15:30  | 5   | The Recognition Principle | Tomás Fernández | Jussieu, corridor 15-16, Informatics room (5th floor) | –     |
 | 16 Dec 2026<br>14:00–15:30 | 6   | Lawvere theories                              | Quentin Schroeder | TBA                      | –     |
 :::
 
