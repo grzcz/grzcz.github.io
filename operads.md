@@ -21,7 +21,7 @@ Everyone's welcome: [email me](mailto:czech@math.univ-paris13.fr) to be added to
 | 3 Nov 2026<br>10:00–11:30 | 1    | Introduction to operads and multicategories   | Grzegorz Czech | [BU Grands Moulins](https://maps.app.goo.gl/S5EkFSFoc9UYjdoZ6), room 8 | [pdf](/files/operads/operads-notes-1.pdf) |
 | 18 Nov 2026<br>14:00–15:30 | 2   | Introductory stuff continued                  | Thomas Moore   | [BU Grands Moulins](https://maps.app.goo.gl/S5EkFSFoc9UYjdoZ6), room 8 | [pdf](/files/operads/operads-notes-2.pdf) |
 | 25 Nov 2026<br>14:00–15:30 | 3   | Monads                                        | Elsa Lubek     | ~~[BU Grands Moulins](https://maps.app.goo.gl/S5EkFSFoc9UYjdoZ6), room 7~~ online (blocus of BU) | [pdf](/files/operads/operads-notes-3.pdf) |
-| 2 Dec 2026<br><span class="moved">16:00–17:30</span> | 4 | Homotopy & homology of algebras over an operad | Dominik Gdesz | Sophie Germain building, room 3071 | –     |
+| 2 Dec 2026<br><span class="moved">16:00–17:30</span> | 4 | Homotopy & homology of algebras over an operad<br>[Based on S. Galatius, A. Kupers and O. Randal-Williams, *Cellular $E_k$-algebras*, 2018. [arXiv](https://arxiv.org/abs/1805.07184)]{.after-talk} | Dominik Gdesz | Sophie Germain building, room 3071 | [pdf](/files/operads/operads-notes-4.pdf) |
 | 9 Dec 2026<br>14:00–15:30  | 5   | The Recognition Principle | Tomás Fernández | Jussieu, corridor 15-16, Informatics room (5th floor) | –     |
 | 16 Dec 2026<br>14:00–15:30 | 6   | Lawvere theories                              | Quentin Schroeder | TBA                      | –     |
 :::
